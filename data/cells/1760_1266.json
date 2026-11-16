@@ -1,6 +1,6 @@
 {"elements":[
 {"type":"node","id":1504448354,"lat":35.2103,"lon":25.33753,"tags":{"name":"ΚΑΛΛΙΟΠΗ","tourism":"hotel","website":"http://www.kalliopi-hotel.gr/e","contact:facebook":"https://www.facebook.com/125605980854514","phone":"+302891032685","overture:id":"8fddfe81-6690-40f3-a356-53e21301e4fd"}},
-{"type":"node","id":5989979296,"lat":35.20912,"lon":25.33697,"tags":{"name":"ΠΕΤΡΑΚΗΣ","shop":"supermarket"}},
+{"type":"node","id":5989979296,"lat":35.20912,"lon":25.33697,"tags":{"name":"ΠΕΤΡΑΚΗΣ","opening_hours":"Mo-Sa 07:00-24:00","shop":"supermarket"}},
 {"type":"node","id":6008168088,"lat":35.21098,"lon":25.33863,"tags":{"amenity":"restaurant","name":"ΑΠΟΜΕΡΟ","name:el":"ΑΠΟΜΕΡΟ","name:en":"Taverna","phone":"+30 2891 031430","contact:facebook":"https://www.facebook.com/319694512160887","overture:id":"6035ebf4-1fbc-404a-8d50-9bb13e551563"}},
 {"type":"node","id":6032796479,"lat":35.20908,"lon":25.33604,"tags":{"amenity":"cafe","description":"fancy  deserts and lunch snacks","name":"Zaxapias"}},
 {"type":"node","id":7894571651,"lat":35.20887,"lon":25.337,"tags":{"name":"ΣΠΑΝΑΚΗΣ","shop":"butcher","contact:facebook":"https://www.facebook.com/112331102821246","email":"spanakis985@gmail.com","phone":"+302891032255","overture:id":"3af3b498-e9b7-4805-ad19-bbd15ee26025"}},
