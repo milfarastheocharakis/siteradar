@@ -1,4 +1,5 @@
 {"elements":[
 {"type":"overture","id":"a39200e6-8921-444e-874a-b89e47b231d8","lat":35.05343,"lon":25.30038,"tags":{"name":"Καφενείο \"ο Σταύρος\", Σκινιας, Αρκαλοχωρι","amenity":"cafe","phone":"+302891091364","contact:facebook":"https://www.facebook.com/340805109390698","addr:city":"Arkalochóri"}},
+{"type":"overture","id":"b8146b80-3877-4d16-af6e-b10378dd3b4d","lat":35.05291,"lon":25.30544,"tags":{"name":"Καφενείο \"ο Σταύρος\", Σκινιας, Αρκαλοχωρι","amenity":"cafe","phone":"+302891091364","contact:facebook":"https://www.facebook.com/340805109390698","addr:city":"Arkalochóri"}},
 {"type":"overture","id":"f3f1d47b-1746-421e-acf5-c260a53afdbc","lat":35.05476,"lon":25.30327,"tags":{"name":"Ford Motor Ελλάς","shop":"car","phone":"+302810382340","contact:facebook":"https://www.facebook.com/327489084308796","addr:street":"ΟΔΟΣ Ρ', Ηράκλειο","addr:city":"Herákleion","addr:postcode":"714 08","brand":"Ford Motor Company"}}
 ]}

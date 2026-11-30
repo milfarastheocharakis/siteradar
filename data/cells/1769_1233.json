@@ -3,5 +3,6 @@
 {"type":"way","id":1078263044,"center":{"lat":35.3892,"lon":24.67741},"tags":{"email":"reservations@dalabelos.gr","name":"Κτήμα Δαλαμπέλος","name:el":"Κτήμα Δαλαμπέλος","name:en":"Dalabelos Estate","phone":"+30 28340 22155","tourism":"hotel","website":"https://www.dalabelos.gr","contact:facebook":"https://www.facebook.com/155672574455690","overture:id":"a29ad17a-2a8a-48e9-b2d9-a61dd1635f61"}},
 {"type":"relation","id":17972650,"center":{"lat":35.39947,"lon":24.66214},"tags":{"name":"Villa Giasemi","tourism":"guest_house"}},
 {"type":"relation","id":17972651,"center":{"lat":35.39942,"lon":24.66197},"tags":{"name":"Villa Arismari","tourism":"guest_house"}},
+{"type":"overture","id":"7aaf1e8c-4e9a-4f3c-b1c8-43dea5e22a4c","lat":35.39942,"lon":24.66207,"tags":{"name":"BELVILLA (GR-74052-26) Sun-kissed villa in Latsimas with swimming pool and garden","tourism":"chalet","website":"http://www.belvilla.de/GR-74052-26","addr:street":"No address","addr:city":"Latsimas","addr:postcode":"74052"}},
 {"type":"overture","id":"856897dc-3e06-4432-a7ea-b8e96badf636","lat":35.39942,"lon":24.66207,"tags":{"name":"BELVILLA (GR-74052-24) Attractive villa in Latsimas with Garden and BBQ","tourism":"chalet","website":"http://www.belvilla.de/GR-74052-24","addr:street":"No address","addr:city":"Latsimas","addr:postcode":"74052"}}
 ]}

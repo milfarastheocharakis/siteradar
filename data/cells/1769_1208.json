@@ -1,3 +1,4 @@
 {"elements":[
+{"type":"overture","id":"5a65c7c8-2200-4c84-94fa-b13794ff7c4e","lat":35.39261,"lon":24.16482,"tags":{"name":"Λουτρό","amenity":"restaurant","overture:category":"restaurant","phone":"+12825071595","contact:facebook":"https://www.facebook.com/246122098813015","addr:street":"Παλιά Εθνική Οδός Αγίων Πάντων-Βρυσών"}},
 {"type":"overture","id":"96ca0d45-263b-45f2-8e12-35784deb43bc","lat":35.38258,"lon":24.16658,"tags":{"name":"Eftrapelia","tourism":"hotel","phone":"+306972502339","website":"https://eftrapelia-villas-chania.com/","contact:facebook":"https://www.facebook.com/112104480222876","addr:city":"Chaniá"}}
 ]}

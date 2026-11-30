@@ -1,5 +1,6 @@
 {"elements":[
 {"type":"node","id":7992790791,"lat":35.04089,"lon":25.97573,"tags":{"name":"Afroditi Apts","tourism":"motel"}},
+{"type":"overture","id":"349e42e3-3f2f-42f5-949a-23eb76353b58","lat":35.04003,"lon":25.97334,"tags":{"name":"Γενικο συνεργειο Ριζωνακης","shop":"car_repair","phone":"+306972861197","contact:facebook":"https://www.facebook.com/1614462402125865","email":"manolis.riz@gmail.com","addr:street":"ΜΑΚΡΥ ΓΙΑΛΟΣ","addr:city":"Μακρύς Γιαλός","addr:postcode":"72055"}},
 {"type":"overture","id":"837a4662-dcc1-41b0-845f-aacd994bcadc","lat":35.04082,"lon":25.96277,"tags":{"name":"Dolce Evita","tourism":"apartment","phone":"+306972546917","contact:facebook":"https://www.facebook.com/104103421368457","email":"tzirvelakisn@gmail.com","addr:city":"Makrygialos Lasithiou"}},
-{"type":"overture","id":"99dd4557-54be-49a0-9668-a59f8b5ea0f5","lat":35.04028,"lon":25.97338,"tags":{"name":"Asterisuites","tourism":"hotel","phone":"+306972622756","website":"http://www.asterisuites.gr/","contact:facebook":"https://www.facebook.com/1135355836612336","email":"info@asterisuites.gr","addr:city":"Μακρύς Γιαλός"}}
+{"type":"overture","id":"99dd4557-54be-49a0-9668-a59f8b5ea0f5","lat":35.04028,"lon":25.97338,"tags":{"name":"Asterisuites","tourism":"hotel","phone":"+306972622756","contact:facebook":"https://www.facebook.com/1135355836612336","email":"info@asterisuites.gr","addr:city":"Μακρύς Γιαλός"}}
 ]}

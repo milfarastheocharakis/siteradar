@@ -1,5 +1,6 @@
 {"elements":[
 {"type":"node","id":5130915627,"lat":35.40911,"lon":24.99399,"tags":{"name":"עקרבים 5","shop":"bookmaker"}},
 {"type":"node","id":14255833001,"lat":35.40961,"lon":24.9941,"tags":{"name":"Maison Meltem","tourism":"hotel","website":"https://www.maisonmeltem.com/en/","contact:facebook":"https://www.facebook.com/388480571016325","email":"maisonmeltem@gmail.com","phone":"+33611920355","overture:id":"91608382-8e90-447f-930a-798fc417f80b"}},
+{"type":"overture","id":"8cd3ac14-267c-4f4a-b50f-7fdc612f9ec9","lat":35.40939,"lon":24.99993,"tags":{"name":"Casa Blue Villa in Crete","tourism":"apartment","phone":"+306985564417","website":"https://www.casablue.gr/","contact:facebook":"https://www.facebook.com/731726030559614","email":"info@casablue.gr"}},
 {"type":"overture","id":"a62d7929-7cbc-4412-b943-e6138e9216c3","lat":35.41098,"lon":24.99132,"tags":{"name":"BlueVedere","tourism":"apartment","phone":"+306956991541","website":"http://bluevedere.com/","contact:facebook":"https://www.facebook.com/1595871483997062","email":"info@bluevedere.com","addr:street":" Αγία Πελαγία","addr:city":"Γάζι","addr:postcode":"71500"}}
 ]}

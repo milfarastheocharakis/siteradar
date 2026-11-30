@@ -1,3 +1,4 @@
 {"elements":[
-{"type":"overture","id":"4341c772-7822-4994-9408-d2a2231e3179","lat":35.10363,"lon":26.05804,"tags":{"name":"Ρακί Μεζέ","amenity":"restaurant","overture:category":"restaurant","phone":"+306978328670","website":"https://rakimezesitia.webnode.gr/","contact:facebook":"https://www.facebook.com/107060221814726","email":"rakimeze2021@gmail.com","addr:street":"Πισκοκέφαλο ","addr:city":"Sitía","addr:postcode":"72300"}}
+{"type":"overture","id":"4341c772-7822-4994-9408-d2a2231e3179","lat":35.10363,"lon":26.05804,"tags":{"name":"Ρακί Μεζέ","amenity":"restaurant","overture:category":"restaurant","phone":"+306978328670","website":"https://rakimezesitia.webnode.gr/","contact:facebook":"https://www.facebook.com/107060221814726","email":"rakimeze2021@gmail.com","addr:street":"Πισκοκέφαλο ","addr:city":"Sitía","addr:postcode":"72300"}},
+{"type":"overture","id":"af0aafe0-97d5-4eb1-ab98-3887f1e9facb","lat":35.10372,"lon":26.0595,"tags":{"name":"Τοεβ Παπαγιανναδων Σητειας.","shop":"agrarian","contact:facebook":"https://www.facebook.com/490653198111887","addr:street":"Παπαγιανναδες Σητειας.","addr:city":"Sikiá"}}
 ]}

@@ -1,4 +1,6 @@
 {"elements":[
 {"type":"way","id":568646313,"center":{"lat":35.24353,"lon":24.94322},"tags":{"contact:email":"info@arodamoslivadi.gr","contact:phone":"+30 2811103269","contact:website":"http://www.arodamoslivadi.gr/","name":"Ξενώνας Αροδαμός","name:el":"Ξενώνας Αροδαμός","name:en":"Arodamos Guesthouse","tourism":"guest_house"}},
+{"type":"overture","id":"231d0ec1-0c3b-4915-b1b1-f3f0fddd8e3a","lat":35.24904,"lon":24.94226,"tags":{"name":"Καταφύγιο Λιβάδι","cuisine":"greek","amenity":"restaurant","contact:facebook":"https://www.facebook.com/1087973654924509"}},
+{"type":"overture","id":"41f8fa77-afd4-4a8e-8a5b-e9a377e5e3f3","lat":35.24225,"lon":24.94377,"tags":{"name":"Arodamos Αροδαμός Παραδοσιακοί Ξενώνες - κρητική κουζίνα","tourism":"hotel","phone":"+306936773659","website":"https://www.arodamoslivadi.gr/index.php/en/","contact:facebook":"https://www.facebook.com/154957054570","email":"info@arodamoslivadi.gr","addr:street":"Livadi Plateau","addr:city":"Krousón","addr:postcode":"70001"}},
 {"type":"overture","id":"fbf4bc3b-4acd-4f9a-87c0-e50d937034ad","lat":35.24351,"lon":24.94323,"tags":{"name":"Arodamos Guesthouse - Apartment - Split Level (5-6 Adults)","tourism":"hotel","contact:facebook":"https://www.facebook.com/588945591496014","addr:city":"Krousonas"}}
 ]}

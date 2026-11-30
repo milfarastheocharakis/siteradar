@@ -1,7 +1,7 @@
 {"elements":[
 {"type":"node","id":302244702,"lat":35.19182,"lon":24.45358,"tags":{"addr:city":"Ασώματος Δ.Φοίνικα","addr:postcode":"74060","contact:phone":"+302832031125","craft":"pottery","name":"Υδρια κεραμικά","operator":"Σταύρος Καλλονάκης","tourism":"attraction","website":"https://hydriaceramics.blogspot.com/","contact:facebook":"https://www.facebook.com/1216671781700587","email":"stkalonakis@yahoo.gr","overture:id":"a1055c5c-f226-40c2-b37c-a2a7ff47be5d"}},
 {"type":"node","id":3592762998,"lat":35.18374,"lon":24.45238,"tags":{"amenity":"pub","name":"Taverna Preveli"}},
-{"type":"node","id":9097527517,"lat":35.18542,"lon":24.45279,"tags":{"amenity":"restaurant","name":"Taverna Despina","contact:facebook":"https://www.facebook.com/503127876381682","phone":"+306978928784","overture:id":"1bd03adc-91d9-4e4a-956e-20beae9f625d","email":"info@villacreta.gr"}},
+{"type":"node","id":9097527517,"lat":35.18542,"lon":24.45279,"tags":{"amenity":"restaurant","name":"Taverna Despina","contact:facebook":"https://www.facebook.com/353394061744724","email":"info@villacreta.gr","phone":"+306978928784","overture:id":"0886c045-0811-43b0-80f5-b75cdf95bad1"}},
 {"type":"node","id":13008813555,"lat":35.19168,"lon":24.45305,"tags":{"addr:city":"Ασώματος","name":"Pelekis Wood Lab Εργαστήριο Ξυλογλυπτικής","shop":"gift"}},
 {"type":"node","id":13168875793,"lat":35.19123,"lon":24.45893,"tags":{"name":"Minimarkt","shop":"convenience"}},
 {"type":"way","id":1435721541,"center":{"lat":35.19168,"lon":24.45399},"tags":{"amenity":"restaurant","cuisine":"greek","name":"Taverne Asomatos"}},

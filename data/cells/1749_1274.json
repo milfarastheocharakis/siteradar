@@ -1,7 +1,7 @@
 {"elements":[
 {"type":"node","id":14081897601,"lat":34.98474,"lon":25.49791,"tags":{"amenity":"restaurant","cuisine":"greek","name":"Ταβέρνα Μάνος-Τζένη","name:en":"Manos - Tzeni Tavern & Cafe","opening_hours":"Mo-Su 08:00-00:00","phone":"+30 2895 061333"}},
 {"type":"way","id":1110746460,"center":{"lat":34.98477,"lon":25.4984},"tags":{"amenity":"restaurant","cuisine":"greek","name":"Κουφογιάννης","website":"http://www.koufogiannis.gr/","contact:facebook":"https://www.facebook.com/1004875579668036","phone":"+302895061340","overture:id":"089a1de2-b1b7-4c92-9912-ec55de3cc985"}},
-{"type":"way","id":1110746462,"center":{"lat":34.98465,"lon":25.49868},"tags":{"name":"Sindonia beach","tourism":"apartment"}},
+{"type":"way","id":1110746462,"center":{"lat":34.98465,"lon":25.49868},"tags":{"name":"Sindonia beach","tourism":"apartment","contact:facebook":"https://www.facebook.com/109691694183292","email":"sykologosgr@yahoo.gr","phone":"+306973539544","overture:id":"72ce21b6-7cfd-4cdf-836b-1497b426b868"}},
 {"type":"way","id":1110746463,"center":{"lat":34.98458,"lon":25.49884},"tags":{"name":"Eirini","tourism":"apartment"}},
 {"type":"way","id":1110750058,"center":{"lat":34.98539,"lon":25.4941},"tags":{"addr:city":"Sidonia","name":"Almyriki","tourism":"apartment"}},
 {"type":"way","id":1110752836,"center":{"lat":34.98501,"lon":25.49729},"tags":{"name":"Σωχωράκης","opening_hours":"Mo-Sa 08:00-14:00, 17:00-17:00; Su 10:00-14:00, 17:00-21:00","shop":"convenience"}},

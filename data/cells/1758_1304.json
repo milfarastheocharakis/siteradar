@@ -1,6 +1,6 @@
 {"elements":[
 {"type":"node","id":6899395187,"lat":35.17912,"lon":26.09687,"tags":{"amenity":"restaurant","name":"EROTOKRITOS"}},
-{"type":"node","id":6899436385,"lat":35.1787,"lon":26.09588,"tags":{"amenity":"restaurant","name":"I Plateia"}},
+{"type":"node","id":6899436385,"lat":35.1787,"lon":26.09588,"tags":{"amenity":"restaurant","name":"I Plateia","website":"http://www.tavernaplateiapiskokefalo.4ty.gr","contact:facebook":"https://www.facebook.com/311057428917130","phone":"+306983581695","overture:id":"f32c06ce-7c0e-4c9c-8a27-3920c8d2476b"}},
 {"type":"node","id":9109429123,"lat":35.17919,"lon":26.09698,"tags":{"amenity":"restaurant","name":"Αέροινον","phone":"+30 698 358 1695","contact:facebook":"https://www.facebook.com/520368361768579","overture:id":"ff4074f2-d952-4a26-b010-93bf11d54e3c"}},
 {"type":"overture","id":"21d3620c-aecd-42ab-911e-352949ccc88c","lat":35.17653,"lon":26.0934,"tags":{"name":"Ψαράκης Αντώνης: Φανοποιείο-Ανταλλακτικά","shop":"car_repair","phone":"+306945294747","contact:facebook":"https://www.facebook.com/102631022101800","email":"psarakisantonis@hotmail.gr","addr:city":"Sitía"}},
 {"type":"overture","id":"78721169-6c55-4b68-9dec-879471028479","lat":35.17653,"lon":26.0934,"tags":{"name":"Φανοποιία-Βαφές Δερμιτζάκης","shop":"car_repair","phone":"+302843026095","contact:facebook":"https://www.facebook.com/517435125101034","addr:street":"Πισκοκέφαλο","addr:city":"Σητεία","addr:postcode":"72300"}},

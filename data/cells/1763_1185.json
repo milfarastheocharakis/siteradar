@@ -1,5 +1,5 @@
 {"elements":[
 {"type":"way","id":304986220,"center":{"lat":35.27241,"lon":23.71994},"tags":{"addr:place":"Αζογυρές","addr:postcode":"73001","amenity":"cafe","cuisine":"regional","name":"To Kafenio Tou Azogire","name:el":"Το Καφενείο Του Αζωγυρέ","phone":"+30 28230 41620","website":"http://azogires-alpha.blogspot.com"}},
 {"type":"way","id":374400973,"center":{"lat":35.2722,"lon":23.71985},"tags":{"name":"art studio and gallery","shop":"art"}},
-{"type":"overture","id":"97b20347-3a0e-49cb-84c1-8119ba7419a7","lat":35.27231,"lon":23.71981,"tags":{"name":"Alfa Cafe Restaurant","cuisine":"chicken","amenity":"restaurant","website":"https://www.azogires.com/restaurant-cafe/","contact:facebook":"https://www.facebook.com/247667075867620"}}
+{"type":"overture","id":"97b20347-3a0e-49cb-84c1-8119ba7419a7","lat":35.27232,"lon":23.71977,"tags":{"name":"Alfa Cafe Restaurant","cuisine":"chicken","amenity":"restaurant","website":"https://www.azogires.com/restaurant-cafe/","contact:facebook":"https://www.facebook.com/247667075867620"}}
 ]}

@@ -1,3 +1,4 @@
 {"elements":[
-{"type":"way","id":1351892187,"center":{"lat":35.20284,"lon":24.23871},"tags":{"amenity":"restaurant","cuisine":"coffee_shop;regional","name":"Βίγλες","phone":"+30 2825 092395","contact:facebook":"https://www.facebook.com/603478110053590","overture:id":"d6d628a9-9b71-4fca-9c64-d5c39bd1b804"}}
+{"type":"way","id":1351892187,"center":{"lat":35.20284,"lon":24.23871},"tags":{"amenity":"restaurant","cuisine":"coffee_shop;regional","name":"Βίγλες","phone":"+30 2825 092395"}},
+{"type":"overture","id":"d6d628a9-9b71-4fca-9c64-d5c39bd1b804","lat":35.20396,"lon":24.2368,"tags":{"name":"Ταβέρνα Χριστόφορος - \"Βίγλες\"","amenity":"events_venue","phone":"+306973035630","contact:facebook":"https://www.facebook.com/603478110053590","addr:street":"Καψοδασος Σφακιά","addr:city":"Sfakiá","addr:postcode":"73011"}}
 ]}

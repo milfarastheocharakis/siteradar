@@ -1,6 +1,6 @@
 {"elements":[
 {"type":"node","id":747024930,"lat":35.18214,"lon":25.2867,"tags":{"name":"Minoan Pots","shop":"hardware"}},
-{"type":"overture","id":"434148cc-863f-40d1-bbb1-6ec4f19b2867","lat":35.18853,"lon":25.28701,"tags":{"name":"Chnarakis farms","shop":"farm","phone":"+306906639589","website":"http://chnarakis-farms.business.site/","contact:facebook":"https://www.facebook.com/1113530075475220","email":"chnarakisfarms@yahoo.gr","addr:city":"Κοινότητα Θραψανού","addr:postcode":"700 06"}},
+{"type":"overture","id":"434148cc-863f-40d1-bbb1-6ec4f19b2867","lat":35.18853,"lon":25.28701,"tags":{"name":"Chnarakis farms","shop":"farm","phone":"+306906639589","contact:facebook":"https://www.facebook.com/1113530075475220","email":"chnarakisfarms@yahoo.gr","addr:city":"Δημοτική Ενότητα Θραψανού","addr:postcode":"700 06"}},
 {"type":"overture","id":"9849a1d8-0c84-4d3b-af30-2ae2c96eb8d8","lat":35.18643,"lon":25.28041,"tags":{"name":"Gluko simeio","shop":"yes","overture:category":"shopping","phone":"+302891041684","contact:facebook":"https://www.facebook.com/478249662370966","addr:street":"thrapsano","addr:city":"Heraklion","addr:postcode":"70006"}},
 {"type":"overture","id":"ad5c7e2e-67ca-49ce-815b-918ebdd68810","lat":35.18698,"lon":25.28032,"tags":{"name":"Super Market  Faistos Θραψανό","shop":"supermarket","phone":"+302891041224","contact:facebook":"https://www.facebook.com/121727605895976","addr:street":"ΘΡΑΨΑΝΟ","addr:city":"Thrapsanó","addr:postcode":"70006"}}
 ]}
