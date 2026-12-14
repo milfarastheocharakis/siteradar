@@ -32,7 +32,7 @@
 {"type":"node","id":5759177722,"lat":35.29042,"lon":25.44616,"tags":{"amenity":"restaurant","cuisine":"greek","name":"Taverna Meltemi"}},
 {"type":"node","id":5759177724,"lat":35.29011,"lon":25.44618,"tags":{"amenity":"car_rental","name":"Direct"}},
 {"type":"node","id":5759177725,"lat":35.29034,"lon":25.44641,"tags":{"name":"Fishspa","shop":"massage"}},
-{"type":"node","id":5759177726,"lat":35.28979,"lon":25.44725,"tags":{"name":"Creta Natura","shop":"cosmetics"}},
+{"type":"node","id":5759177726,"lat":35.28982,"lon":25.44722,"tags":{"addr:city":"Malia","addr:postcode":"70007","addr:street":"Νικολάου Γραμματικάκη","name":"Travel in Crete","opening_hours":"Mo-Su 09:00 - 22:00","operator":"Roger Offermans","shop":"travel_agency","website":"https://travelincrete.com"}},
 {"type":"node","id":5759177728,"lat":35.28999,"lon":25.44812,"tags":{"amenity":"bar","name":"Villa Malia"}},
 {"type":"node","id":5759177729,"lat":35.29049,"lon":25.44573,"tags":{"amenity":"bar","name":"Alexander Café & Musik-Bar"}},
 {"type":"node","id":5759177730,"lat":35.28988,"lon":25.44708,"tags":{"amenity":"cafe","name":"Medusa"}},
